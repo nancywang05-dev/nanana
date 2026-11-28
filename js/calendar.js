@@ -150,7 +150,7 @@ const memories = [
     ],
   },
   {
-    id: "haunted house",
+    id: "crosswalk",
     start: "2026-11-11",
     end: "2026-11-11",
     symbolImage: "../images/memories/20261111.png",
@@ -202,6 +202,28 @@ const memories = [
       {
         src: "../images/memories/20261117-redcup.jpg",
         caption: "Love the design",
+      },
+    ],
+  },
+  {
+    id: "hangout with Ou",
+    start: "2026-11-28",
+    end: "2026-11-28",
+    symbolImage: "../images/memories/20261128.png",
+    title: "Hangout day",
+    text: "It's Friendsgiving day!",
+    photos: [
+      {
+        src: "../images/memories/20261128-play.jpg",
+        caption: "A quick match?",
+      },
+      {
+        src: "../images/memories/20261128-popmart.jpg",
+        caption: "Awww",
+      },
+      {
+        src: "../images/memories/20261128-sweet.jpg",
+        caption: "Our lives deserve something sweet",
       },
     ],
   },
