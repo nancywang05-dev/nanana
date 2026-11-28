@@ -218,7 +218,7 @@ const memories = [
         caption: "A quick match?",
       },
       {
-        src: "../images/memories/20261128-popmart.jpg",
+        src: "../images/memories/20261128-popmart.JPG",
         caption: "Awww",
       },
       {
