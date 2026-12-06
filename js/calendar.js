@@ -227,6 +227,24 @@ const memories = [
       },
     ],
   },
+  {
+    id: "flower arrangement",
+    start: "2026-12-05",
+    end: "2026-12-05",
+    symbolImage: "../images/memories/20261205.png",
+    title: "Refreshment day",
+    text: "It's time to fresh up my home",
+    photos: [
+      {
+        src: "../images/memories/20261205-bedroomflower.jpg",
+        caption: "flowers next to my bed",
+      },
+      {
+        src: "../images/memories/20261205-livingroomflower.JPG",
+        caption: "flowers on dining table",
+      },
+    ],
+  },
 ];
 
 const daysEl = document.getElementById("calendar-days");
