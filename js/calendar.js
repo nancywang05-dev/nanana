@@ -240,7 +240,7 @@ const memories = [
         caption: "flowers next to my bed",
       },
       {
-        src: "../images/memories/20261205-livingroomflower.JPG",
+        src: "../images/memories/20261205-livingroomflower.jpg",
         caption: "flowers on dining table",
       },
     ],
