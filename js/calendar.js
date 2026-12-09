@@ -245,6 +245,20 @@ const memories = [
       },
     ],
   },
+  {
+    id: "birthday",
+    start: "2026-12-10",
+    end: "2026-12-10",
+    symbolImage: "../images/memories/20261210.png",
+    title: "Birthday shopping bliss",
+    text: "Treated myself today and it feels good to celebrate me. \nAnd I'm so grateful for my friends and their thoughtful birthday gifts (not gonna present here cuz I want to keep them as my own personal joy off camera).",
+    photos: [
+      {
+        src: "../images/memories/20261210-shopping.jpg",
+        caption: "little finds",
+      },
+    ],
+  },
 ];
 
 const daysEl = document.getElementById("calendar-days");
